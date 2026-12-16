@@ -61,7 +61,7 @@ Each run will consume a single configuration and run tests for one application a
 
 ### Android
 
-To test a mobile app, you need to set up [Appium](https://appium.io) and [run an Appium server](http://appium.io/docs/en/about-appium/getting-started). Make sure there is at least one physical or virtual (Android emulator or iPhone simulator) device connected. For a demo, run: `mvn test -DjtlProps=$(echo pwd)/demos/stackoverflow_android.properties` (modify `android.appPath=` as needed).
+To test a mobile app, you need to set up [Appium](https://appium.io) and [run an Appium server](https://appium.io/docs/en/latest/quickstart). Make sure there is at least one physical or virtual (Android emulator or iPhone simulator) device connected. For a demo, run: `mvn test -DjtlProps=$(echo pwd)/demos/stackoverflow_android.properties` (modify `android.appPath=` as needed).
 
 ```ini
 mobile.appiumUrl=http://127.0.0.1:4723/wd/hub
