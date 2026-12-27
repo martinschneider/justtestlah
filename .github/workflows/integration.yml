@@ -65,7 +65,7 @@ jobs:
       - name: Create and test archetype
         run: chmod +x ./scripts/archetype-verifier.sh && ./scripts/archetype-verifier.sh
   android:
-    runs-on: macos-11
+    runs-on: macos-26
     name: Android
     steps:
       - name: Checkout
